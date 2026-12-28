@@ -21,13 +21,13 @@ import sys
 import urllib.request
 from pathlib import Path
 
-# Bio-Formats 8.5.0 (2026-03). zstd compression supported since 6.8.0; runs on
-# Java 8-21 (scyjava/cjdk provides Zulu 11 at runtime). Bump VERSION + SHA256
-# together to upgrade.
-VERSION = "8.5.0"
-SHA256 = "c6e60665d53a334b66e4d635340151f403dfe57a64704c573dd4c03b873befb9"
+# Bio-Formats 9.0.0 (2026-12), from the GitHub release. Requires Java 11+ at
+# runtime (scyjava/cjdk provides Zulu 11). Bump VERSION + SHA256 together to
+# upgrade; the SHA256 is the asset digest shown on the GitHub release page.
+VERSION = "9.0.0"
+SHA256 = "3bcb9913d433d1afe7c5b4954ab709d2f323f2f605982d30987d017e73a6e4fb"
 URL = (
-    f"https://downloads.openmicroscopy.org/bio-formats/{VERSION}/artifacts/"
+    f"https://github.com/ome/bioformats/releases/download/v{VERSION}/"
     "bioformats_package.jar"
 )
 
